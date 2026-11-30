@@ -69,6 +69,7 @@ Total: 12 Videos
 
 | Date     | Videogame                            | Song Title                                                     | Composer             | Youtube Link                 | Key      | BPM | Genre           | Time  |
 |----------|--------------------------------------|----------------------------------------------------------------|----------------------|------------------------------|--------- |-----|-----------------|-------|
+| 27.11.26 | The Legend of Zelda: Ocarina of Time | Fairy Flying                                                   | Koji Kondo           | https://youtu.be/UeMdtZKSfNY | C Major  | 105 | Melodic Dubstep | 02:02 |
 | 13.11.26 | The Legend of Zelda: Ocarina of Time | Lon Lon Farm                                                   | Koji Kondo           | https://youtu.be/D5OIKP3ugKo | D Major  | 105 | Melodic Dubstep | 02:43 |
 | 04.11.26 | The Legend of Zelda: Ocarina of Time | [Songlist](#The-Legend-of-Zelda-Ocarina-of-Time-Dubstep-Mix)   | Koji Kondo           | https://youtu.be/qwCtcotkoOM |          |     | Melodic Dubstep | 18:21 |
 | 30.10.26 | FNAF: Secrets of the Mimic           | It Doesn't Matter                                              | The Living Tombstone | https://youtu.be/K6Q-LpYSr0U | B Minor  | 192 | Drumstep        | 03:43 |

@@ -63,12 +63,13 @@ An overview of my video uploads. Work in progress. Still needs:
 ## Video List
 
 ### Year 2026
-Total: 12 Videos
+Total: 14 Videos
 
 [Back to top](#vds)
 
 | Date     | Videogame                            | Song Title                                                     | Composer             | Youtube Link                 | Key      | BPM | Genre           | Time  |
 |----------|--------------------------------------|----------------------------------------------------------------|----------------------|------------------------------|--------- |-----|-----------------|-------|
+| 04.12.26 | The Legend of Zelda: Ocarina of Time | Kokiri Forest                                                  | Koji Kondo           | https://youtu.be/Tord7o25vwo | F Major  | 140 | Melodic Dubstep | 02:32 |
 | 27.11.26 | The Legend of Zelda: Ocarina of Time | Fairy Flying                                                   | Koji Kondo           | https://youtu.be/UeMdtZKSfNY | C Major  | 105 | Melodic Dubstep | 02:02 |
 | 13.11.26 | The Legend of Zelda: Ocarina of Time | Lon Lon Farm                                                   | Koji Kondo           | https://youtu.be/D5OIKP3ugKo | D Major  | 105 | Melodic Dubstep | 02:43 |
 | 04.11.26 | The Legend of Zelda: Ocarina of Time | [Songlist](#The-Legend-of-Zelda-Ocarina-of-Time-Dubstep-Mix)   | Koji Kondo           | https://youtu.be/qwCtcotkoOM |          |     | Melodic Dubstep | 18:21 |

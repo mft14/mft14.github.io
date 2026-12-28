@@ -194,7 +194,7 @@ Total: 23 videos
 |----------  |--------------------------------------|-------------------------------|-----------------------------|------------------------------|----------|----------|---------------|-------|
 | 2022-12-30 | GTA San Andreas                      | GTA San Andreas Theme         | Michael Hunter              | https://youtu.be/UyXPX4mTkqI | G Minor  | 97       | House         | 03:06 |
 | 2022-12-23 | Terraria                             | Underground Corruption        | Scott Lloyd Shelly          | https://youtu.be/m1mCtKs0WVI | G Major  | 116      | Metal         | 02:25 |
-| 2022-12-16 | Payday 2                             | Death Row (Assault)           | Simon Viklund               | https://youtu.be/9KUEXSPdwBg | C Major  | 126      | Metal         | 03:06 |
+| 2022-12-16 | Payday 2                             | Death Row (Assault)           | Simon Viklund               | https://youtu.be/DyPlGhbKgfQ | C Major  | 126      | Metal         | 03:06 |
 | 2022-12-03 | Terraria                             | Frost Moon                    | Scott Lloyd Shelly          | https://youtu.be/9KUEXSPdwBg | C Major  | 126      | Metal         | 03:08 |
 | 2022-11-10 | Team Fortress 2                      | MEDIC!                        | Mike Morasky                | https://youtu.be/O_lmHGCm0HA | C Minor  | 130      | Hard Rock     | 01:48 |
 | 2022-11-04 | The Legend of Zelda: Ocarina of Time | Hyrule Field                  | Koji Kondo                  | https://youtu.be/TaTB9grtgM4 | G Major  | 150      | Metal         | 04:26 |
@@ -762,7 +762,7 @@ Total: 30 videos
 ## Medleys
 
 ### The Legend of Zelda: Ocarina of Time Dubstep Mix
-Date: 05.11.26 | Composer: Koji Kondo | Genre: Dubstep | Time: 18:21
+Date: 2026-11-05 | Composer: Koji Kondo | Genre: Dubstep | Time: 18:21
 
 | Youtube Timestamp                           | Song Title                        |
 |---------------------------------------------|-----------------------------------|
@@ -780,7 +780,7 @@ Date: 05.11.26 | Composer: Koji Kondo | Genre: Dubstep | Time: 18:21
 | [16:41](https://youtu.be/qwCtcotkoOM?t=999) | End Credits                       |
 
 ### Super Mario Sunshine Medley 2
-Date: 11.09.20 | Composer: Koji Kondo - Shinobu Tanaka | Genre: Metalstep | Time: 11:37
+Date: 2020-09-11 | Composer: Koji Kondo - Shinobu Tanaka | Genre: Metalstep | Time: 11:37
 
 | Youtube Timestamp                           | Song Title                        |
 |-------------------------------------------- |-----------------------------------|
@@ -800,7 +800,7 @@ Date: 11.09.20 | Composer: Koji Kondo - Shinobu Tanaka | Genre: Metalstep | Time
 
 
 ### Starfox Adventures Medley 2
-Date: 13.09.19 | Composer: David Wise - Ben Cullum | Genre: Dubstep | Time: 08:11
+Date: 2019-09-13 | Composer: David Wise - Ben Cullum | Genre: Dubstep | Time: 08:11
 
 | Youtube Timestamp                          | Song Title               |
 |--------------------------------------------|--------------------------|
@@ -814,7 +814,7 @@ Date: 13.09.19 | Composer: David Wise - Ben Cullum | Genre: Dubstep | Time: 08:1
 
 
 ### Mario Kart Doubledash Medley
-Date: 21.12.18 | Composer: Shinobu Tanaka - Kenta Nagata | Genre: Metal | Time: 07:12 |
+Date: 2018-12-21 | Composer: Shinobu Tanaka - Kenta Nagata | Genre: Metal | Time: 07:12 |
 
 | Youtube Timestamp                          | Song Title                |
 |--------------------------------------------|-------------------------- |
@@ -828,7 +828,7 @@ Date: 21.12.18 | Composer: Shinobu Tanaka - Kenta Nagata | Genre: Metal | Time: 
 
 
 ### Stardew Valley Mines Medley
-Date: 29.06.18 | Composer: Eric Barone | Genre: Dubstep | Time: 03:59
+Date: 2018-06-29 | Composer: Eric Barone | Genre: Dubstep | Time: 03:59
 
 | Youtube Timestamp                          | Song Title        |
 |--------------------------------------------|-------------------|
@@ -838,7 +838,7 @@ Date: 29.06.18 | Composer: Eric Barone | Genre: Dubstep | Time: 03:59
 
 
 ### Terraria Medley 3
-Date: 08.12.17 | Composer: Scott Lloyd Shelly | Genre: Metal | Time: 09:52
+Date: 2017-12-08 | Composer: Scott Lloyd Shelly | Genre: Metal | Time: 09:52
 
 | Youtube Timestamp                          | Song Title      |
 |--------------------------------------------|-----------------|
@@ -853,7 +853,7 @@ Date: 08.12.17 | Composer: Scott Lloyd Shelly | Genre: Metal | Time: 09:52
 
 
 ### Donkey Kong 64 Medley
-Date: 21.12.16 | Composer: Grant Kirkhope | Genre: Metal | Time: 05:32
+Date: 2016-12-21 | Composer: Grant Kirkhope | Genre: Metal | Time: 05:32
 
 | Youtube Timestamp                          | Song Title             |
 |--------------------------------------------|------------------------|
@@ -862,7 +862,7 @@ Date: 21.12.16 | Composer: Grant Kirkhope | Genre: Metal | Time: 05:32
 | [4:30](https://youtu.be/fpifbLHCR0M?t=270) | Dogadon 2              |
 
 ### Overwatch Medley
-Date: 28.10.16 | Composer: Derek Duke - Neal Acree - Sam Cardon - Cris Velasco | Genre: Metal | Time: 03:17 |
+Date: 2016-10-28 | Composer: Derek Duke - Neal Acree - Sam Cardon - Cris Velasco | Genre: Metal | Time: 03:17 |
 
 | Youtube Timestamp                         | Song Title                                |
 |-------------------------------------------|-------------------------------------------|
@@ -871,7 +871,7 @@ Date: 28.10.16 | Composer: Derek Duke - Neal Acree - Sam Cardon - Cris Velasco |
 
 
 ### Payday 2 Medley
-Date: 19.02.16 | Composer: Alesso - Simon Viklund | Genre: Metal | Time: 7:12
+Date: 2016-02-19 | Composer: Alesso - Simon Viklund | Genre: Metal | Time: 7:12
 
 | Youtube Timestamp                          | Song Title      |
 |--------------------------------------------|-----------------|
@@ -883,7 +883,7 @@ Date: 19.02.16 | Composer: Alesso - Simon Viklund | Genre: Metal | Time: 7:12
 
 
 ### Just Cause 2 Medley
-Date: 30.11.15 | Composer: Mats Lundgren | Genre: Rock | Time: 02:17
+Date: 2015-11-30 | Composer: Mats Lundgren | Genre: Rock | Time: 02:17
 
 | Youtube Timestamp                         | Song Title           |
 |-------------------------------------------|----------------------|
@@ -894,7 +894,7 @@ Date: 30.11.15 | Composer: Mats Lundgren | Genre: Rock | Time: 02:17
 
 
 ### Nintendo 64 Medley
-Date: 02.10.15 | Composer: Koji Kondo - Grant Kirkhope - Junichi Masuda | Genre: Metal - Acoustic | Time: 07:21 |
+Date: 2015-10-02 | Composer: Koji Kondo - Grant Kirkhope - Junichi Masuda | Genre: Metal - Acoustic | Time: 07:21 |
 
 | Youtube Timestamp                          | Song Title                                            |
 |--------------------------------------------|-------------------------------------------------------|
@@ -906,7 +906,7 @@ Date: 02.10.15 | Composer: Koji Kondo - Grant Kirkhope - Junichi Masuda | Genre:
 
 
 ### Aura Kingdom Medley 
-Date: 22.05.15 | Composer: X-Legend | Genre: Hard Rock | Time: 07:32 |
+Date: 2015-05-22 | Composer: X-Legend | Genre: Hard Rock | Time: 07:32 |
 
 | Youtube Timestamp                          | Song Title                    |
 |--------------------------------------------|-------------------------------|
@@ -921,7 +921,7 @@ Date: 22.05.15 | Composer: X-Legend | Genre: Hard Rock | Time: 07:32 |
 
 
 ### Yoshi Medley
-Date: 27.04.15 |
+Date: 2015-04-27 |
 - ComposKoji Kondo (Yoshi's Island)
 - Kazumi Totaka (Yoshi Story)
 - Hirokazu Ando (Super Smash Bros. Melee)
@@ -938,7 +938,7 @@ Genre: Rock  | Time: 03:14
 
 
 ### TLoZ: Spirit Tracks Medley
-Date: 21.03.15 | Composer: Toru Minegishi - Manaka Tominaga - Asuka Ota - Koji Kondo | Genre: Rock | Time: 06:02 |
+Date: 2015-03-21 | Composer: Toru Minegishi - Manaka Tominaga - Asuka Ota - Koji Kondo | Genre: Rock | Time: 06:02 |
 
 | Youtube Timestamp                          | Song Title                 |
 |--------------------------------------------|----------------------------|
@@ -950,7 +950,7 @@ Date: 21.03.15 | Composer: Toru Minegishi - Manaka Tominaga - Asuka Ota - Koji K
 
 
 ### Pokémon Ruby/Sapphire/Emerald Medley
-Date: 28.11.14 | Composer: Go Ichinose - Junichi Masuda - Morikazu Aoki - Hitomi Sato | Genre: Metal | Time: 07:47 |
+Date: 2014-11-28 | Composer: Go Ichinose - Junichi Masuda - Morikazu Aoki - Hitomi Sato | Genre: Metal | Time: 07:47 |
 
 | Youtube Timestamp                          | Song Title         |
 |--------------------------------------------|--------------------|
@@ -964,7 +964,7 @@ Date: 28.11.14 | Composer: Go Ichinose - Junichi Masuda - Morikazu Aoki - Hitomi
 
 
 ### Pokemon Gold/Silver/Crystal Medley 2
-Date: 08.08.14 | Composer: Junichi Masuda - Go Ichinose | Genre: Metal | Time: 07:21 |
+Date: 2014-08-08 | Composer: Junichi Masuda - Go Ichinose | Genre: Metal | Time: 07:21 |
 
 | Youtube Timestamp                          | Song Title                    |
 |-----------------------------------------   |-------------------------------|
@@ -978,7 +978,7 @@ Date: 08.08.14 | Composer: Junichi Masuda - Go Ichinose | Genre: Metal | Time: 0
 
 
 ### Pokemon Gold/Silver/Crystal Medley
-Date: 01.08.14 | Composer: Junichi Masuda - Go Ichinose | Genre: Metal | Time: 07:21 |
+Date: 2014-08-01 | Composer: Junichi Masuda - Go Ichinose | Genre: Metal | Time: 07:21 |
 
 | Youtube Timestamp                          | Song Title                       |
 |-----------------------------------------   |----------------------------------|
@@ -993,7 +993,7 @@ Date: 01.08.14 | Composer: Junichi Masuda - Go Ichinose | Genre: Metal | Time: 0
 
 
 ### Minecraft Medley
-Date: 11.07.14 | Composer: C418 | Genre: Ambient | Time: 07:11 |
+Date: 2014-07-11 | Composer: C418 | Genre: Ambient | Time: 07:11 |
 | Youtube Timestamp                          | Song Title        |
 |-----------------------------------------   |-------------------|
 | [0:00](https://youtu.be/Ug168bFX_qo?t=0)   | Clark             |
@@ -1005,7 +1005,7 @@ Date: 11.07.14 | Composer: C418 | Genre: Ambient | Time: 07:11 |
 
 
 ### TLoZ: Phantom Hourglass Medley
-Date: 28.03.14 | Composer: Kenta Nagata - Toru Minegishi | Genre: Rock | Time: 07:18 |
+Date: 2014-03-28 | Composer: Kenta Nagata - Toru Minegishi | Genre: Rock | Time: 07:18 |
 
 | Youtube Timestamp                          | Song Title             |
 |-----------------------------------------   |------------------------|
@@ -1017,7 +1017,7 @@ Date: 28.03.14 | Composer: Kenta Nagata - Toru Minegishi | Genre: Rock | Time: 0
 | [6:10](https://youtu.be/ObLv0wr5Ngs?t=370) | The Virtue Of A Hero   |
 
 ### Pokémon Red/Blue/Yellow Medley
-Date: 19.01.14 | Composer: Junichi Masuda | Genre: Rock | Time: 07:21 |
+Date: 2014-01-19 | Composer: Junichi Masuda | Genre: Rock | Time: 07:21 |
 
 | Youtube Timestamp                          | Song Title                       |
 |-----------------------------------------   |------------------------          |
@@ -1033,7 +1033,7 @@ Date: 19.01.14 | Composer: Junichi Masuda | Genre: Rock | Time: 07:21 |
 
 
 ### Banjo-Kazooie Levus Medley
-Date: 03.01.14 | Composer: Grant Kirkhope | Genre: Metal | Time: 04:27 |
+Date: 2014-01-03 | Composer: Grant Kirkhope | Genre: Metal | Time: 04:27 |
 
 | Youtube Timestamp                          | Song Title                       |
 |-----------------------------------------   |------------------------          |
@@ -1053,7 +1053,7 @@ Date: 03.01.14 | Composer: Grant Kirkhope | Genre: Metal | Time: 04:27 |
 
 
 ### Terraria Medley 1.2 Medley
-Date: 31.12.13 | Composer: Scott Lloyd Shelly | Genre: Metal | Time: 13:04 |
+Date: 2013-12-31 | Composer: Scott Lloyd Shelly | Genre: Metal | Time: 13:04 |
 
 | Youtube Timestamp                           | Song Title        |
 |---------------------------------------------|-------------------|
@@ -1071,7 +1071,7 @@ Date: 31.12.13 | Composer: Scott Lloyd Shelly | Genre: Metal | Time: 13:04 |
 
 
 ### Team Fortress 2 Two Cities Medley
-Date: 20.12.13 | Composer: Mike Morasky | Genre: Metal | Time: 03:50 |
+Date: 2013-12-20 | Composer: Mike Morasky | Genre: Metal | Time: 03:50 |
 
 | Youtube Timestamp                          | Song Title                    |
 |------------                                |--------------                 |
@@ -1092,7 +1092,7 @@ Date: 20.12.13 | Composer: Mike Morasky | Genre: Metal | Time: 03:50 |
 
 
 ### Halloween Night Medley
-Date: 31.10.13 | Composer: Koji Kondo - Yoko Shimomura - Mike Morasky - C418 aka Daniel Rosenfeld | Time: 03:26 |
+Date: 2013-10-31 | Composer: Koji Kondo - Yoko Shimomura - Mike Morasky - C418 aka Daniel Rosenfeld | Time: 03:26 |
 
 | Youtube Timestamp                          | Song Title                                     |
 |------------                                |--------------                                  |
@@ -1103,7 +1103,7 @@ Date: 31.10.13 | Composer: Koji Kondo - Yoko Shimomura - Mike Morasky - C418 aka
 
 
 ### New Super Mario Bros. U Medley
-Date: 13.09.13 | Composer: Shiho Fujii - Mahito Yokota | Genre: Rock | Time: 07:05 |
+Date: 2013-09-13 | Composer: Shiho Fujii - Mahito Yokota | Genre: Rock | Time: 07:05 |
 
 | Youtube Timestamp                          | Song Title        |
 |------------                                |--------------     |
@@ -1116,7 +1116,7 @@ Date: 13.09.13 | Composer: Shiho Fujii - Mahito Yokota | Genre: Rock | Time: 07:
 
 
 ### Starfox Adventures Medley
-Date: 19.07.13 | Composer: David Wise | Genre: Rock | Time: 08:49 |
+Date: 2013-07-19 | Composer: David Wise | Genre: Rock | Time: 08:49 |
 
 | Youtube Timestamp                          | Song Title                 |
 |------------                                |--------------              |
@@ -1132,7 +1132,7 @@ Date: 19.07.13 | Composer: David Wise | Genre: Rock | Time: 08:49 |
 
 
 ### Super Mario Sunshine Medley
-Date: 05.07.13 | Composer: Koji Kondo - Shinobu Tanaka | Genre: Rock | Time: 07:42 |
+Date: 2013-07-05 | Composer: Koji Kondo - Shinobu Tanaka | Genre: Rock | Time: 07:42 |
 
 | Youtube Timestamp                          | Song Title                     |
 |------------                                |--------------                  |
@@ -1144,7 +1144,7 @@ Date: 05.07.13 | Composer: Koji Kondo - Shinobu Tanaka | Genre: Rock | Time: 07:
 | [6:10](https://youtu.be/8SLH-69z-hY?t=370) | Baia Paradiso (Noki Bay)       |
 
 ### Sonic Medley
-Date: 07.06.13 | Composer:
+Date: 2013-06-07 | Composer:
 - Sonic = Masato Nakamura
 - Sonic The Fighters = Maki Morrow - Tomoya Ohtani - Seirou Okamoto
 - Sonic Rush Adventure = Mariko Nanba
@@ -1158,7 +1158,7 @@ Genre: Rock | Time: 03:56 |
 
  
 ### Terraria Medley
-Date: 26.04.13 | Composer: Scott Lloyd Shelly | Genre: Rock | Time: 07:07 |
+Date: 2013-04-26 | Composer: Scott Lloyd Shelly | Genre: Rock | Time: 07:07 |
 
 | Youtube Timestamp                          | Song Title         |
 |------------                                |--------------      |

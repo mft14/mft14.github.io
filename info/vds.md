@@ -63,12 +63,16 @@ An overview of my video uploads. Work in progress. Still needs:
 ## Video List
 
 ### Year 2026
-Total: 14 Videos
+Total: 18 Videos
 
 [Back to top](#vds)
 
 | Date     | Videogame                            | Song Title                                                     | Composer             | Youtube Link                 | Key      | BPM | Genre           | Time  |
 |----------|--------------------------------------|----------------------------------------------------------------|----------------------|------------------------------|--------- |-----|-----------------|-------|
+| 26.12.26 | The Legend of Zelda: Ocarina of Time | Twinrova                                                       | Koji Kondo           | https://youtu.be/RW5giUGAYxY | C Minor  | 120 | Dubstep         | 02:31 |
+| 25.12.26 | Team Fortress 2                      | ROBOTS!                                                        | Mike Morasky         | https://youtu.be/XKdSjWdZvNU | D Minor  | 140 | Dubstep         | 02:23 |
+| 23.12.26 | The Legend of Zelda: Ocarina of Time | Twinrova                                                       | Koji Kondo           | https://youtu.be/dLv9vhE5MHE | A Minor  | 120 | Dubstep         | 02:04 |
+| 22.12.26 | The Legend of Zelda: Ocarina of Time | Gerudo Valley                                                  | Koji Kondo           | https://youtu.be/bK1lyF1N0Og | F#Major  | 120 | Dubstep         | 02:21 |
 | 04.12.26 | The Legend of Zelda: Ocarina of Time | Kokiri Forest                                                  | Koji Kondo           | https://youtu.be/Tord7o25vwo | F Major  | 140 | Melodic Dubstep | 02:32 |
 | 27.11.26 | The Legend of Zelda: Ocarina of Time | Fairy Flying                                                   | Koji Kondo           | https://youtu.be/UeMdtZKSfNY | C Major  | 105 | Melodic Dubstep | 02:02 |
 | 13.11.26 | The Legend of Zelda: Ocarina of Time | Lon Lon Farm                                                   | Koji Kondo           | https://youtu.be/D5OIKP3ugKo | D Major  | 105 | Melodic Dubstep | 02:43 |

@@ -784,19 +784,19 @@ Date: 11.09.20 | Composer: Koji Kondo - Shinobu Tanaka | Genre: Metalstep | Time
 
 | Youtube Timestamp                          | Song Title                        |
 |--------------------------------------------|-----------------------------------|
-| [0:00](https://youtu.be/_LarVz6PROc?=0)    | Title Screen                      |
-| [0:15](https://youtu.be/_LarVz6PROc?=15)   | Delfino Plaza (Piazza Delfino)    |
-| [0:59](https://youtu.be/_LarVz6PROc?=59)   | Bianco Hills (Monte Bianco)       |
-| [1:52](https://youtu.be/_LarVz6PROc?=112)  | Boss Battle                       |
-| [3:07](https://youtu.be/_LarVz6PROc?=187)  | Ricco Harbor (Porto d'Oro)        |
-| [4:14](https://youtu.be/_LarVz6PROc?=254)  | Deep Sea of Mare                  |
-| [5:20](https://youtu.be/_LarVz6PROc?=320)  | Secret Course (Super Mario Theme) |
-| [6:50](https://youtu.be/_LarVz6PROc?=410)  | Mini Boss Battle                  |
-| [7:43](https://youtu.be/_LarVz6PROc?=463)  | Shadow Mario (Mario Morgana)      |
-| [8:22](https://youtu.be/_LarVz6PROc?=502)  | Sandbird (Sky & Sea)              |
-| [9:23](https://youtu.be/_LarVz6PROc?=563)  | Pinna Park (Parco Fortuna)        |
-| [10:51](https://youtu.be/_LarVz6PROc?=651) | Mario's Triumph                   |
-| [11:02](https://youtu.be/_LarVz6PROc?=662) | Hotel Delfino                     |
+| [0:00](https://youtu.be/_LarVz6PROc)    | Title Screen                      |
+| [0:15](https://youtu.be/_LarVz6PROc?t=15)   | Delfino Plaza (Piazza Delfino)    |
+| [0:59](https://youtu.be/_LarVz6PROc?t=59)   | Bianco Hills (Monte Bianco)       |
+| [1:52](https://youtu.be/_LarVz6PROc?t=112)  | Boss Battle                       |
+| [3:07](https://youtu.be/_LarVz6PROc?t=187)  | Ricco Harbor (Porto d'Oro)        |
+| [4:14](https://youtu.be/_LarVz6PROc?t=254)  | Deep Sea of Mare                  |
+| [5:20](https://youtu.be/_LarVz6PROc?t=320)  | Secret Course (Super Mario Theme) |
+| [6:50](https://youtu.be/_LarVz6PROc?t=410)  | Mini Boss Battle                  |
+| [7:43](https://youtu.be/_LarVz6PROc?t=463)  | Shadow Mario (Mario Morgana)      |
+| [8:22](https://youtu.be/_LarVz6PROc?t=502)  | Sandbird (Sky & Sea)              |
+| [9:23](https://youtu.be/_LarVz6PROc?t=563)  | Pinna Park (Parco Fortuna)        |
+| [10:51](https://youtu.be/_LarVz6PROc?t=651) | Mario's Triumph                   |
+| [11:02](https://youtu.be/_LarVz6PROc?t=662) | Hotel Delfino                     |
 
 
 ### Starfox Adventures Medley 2
